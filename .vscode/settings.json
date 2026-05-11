@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "d:\\Downloads\\lib\\jcalendar-1.4.jar",
+        "d:\\Downloads\\lib\\jgoodies-common-1.2.0.jar",
+        "d:\\Downloads\\lib\\jgoodies-looks-2.4.1.jar",
+        "d:\\Downloads\\lib\\junit-4.6.jar"
+    ]
+}
